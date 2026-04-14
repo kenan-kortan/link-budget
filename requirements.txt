@@ -1,0 +1,28 @@
+# SpaceCom Link Analyzer - Requirements & Dependencies
+
+## Core Dependencies
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+pandas>=2.0.0
+
+## Orbital Mechanics
+skyfield>=1.46.0
+sgp4>=2.21.0
+
+## Testing & Validation
+pytest>=7.3.0
+pytest-cov>=4.1.0
+
+## Documentation & Reporting
+jinja2>=3.1.0
+markdown>=3.4.0
+weasyprint>=59.0
+
+## Interactive UI (Bonus)
+streamlit>=1.28.0
+plotly>=5.15.0
+
+## Utilities
+jupyter>=1.0.0
+notebook>=7.0.0
